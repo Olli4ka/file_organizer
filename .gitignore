@@ -4,8 +4,10 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
 
 # Virtual environment
@@ -14,3 +16,16 @@ venv/
 
 # Environment variables
 .env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*

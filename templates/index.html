@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>File Organizer</title>
+
+    <!-- Favicon -->
+    <link
+        rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📁</text></svg>"
+    >
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <div class="container py-5">
+
+        <!-- Header -->
+        <header class="text-center mb-5">
+            <h1 class="display-4 fw-bold">File Organizer</h1>
+
+            <p class="lead text-muted">
+                Your files, organized automatically.
+            </p>
+        </header>
+
+        <main>
+
+            <!-- Folder selection -->
+            <section class="card shadow-sm">
+                <div class="card-body p-4">
+
+                    <h2 class="h4 mb-3">Choose a folder</h2>
+
+                    <p class="text-muted">
+                        Enter the full path to the folder you want to organize.
+                    </p>
+
+                    <div class="mb-3">
+                        <label for="folder-path" class="form-label">
+                            Folder path
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="folder-path"
+                            placeholder="Example: D:\Photos"
+                        >
+                    </div>
+
+                    <button
+                        type="button"
+                        class="btn btn-primary"
+                        id="preview-button"
+                    >
+                        Preview organization
+                    </button>
+
+                </div>
+            </section>
+
+            <!-- Organization preview -->
+            <section class="card shadow-sm mt-4">
+                <div class="card-body p-4">
+
+                    <h2 class="h4 mb-3">Organization preview</h2>
+
+                    <p class="text-muted">
+                        Review how your files will be organized before applying changes.
+                    </p>
+
+                    <div id="preview-results">
+                        <div class="text-center text-muted py-4">
+                            Your organization preview will appear here.
+                        </div>
+                    </div>
+
+                    <div class="mt-4 text-end">
+                        <button
+                            type="button"
+                            class="btn btn-success"
+                            id="organize-button"
+                            disabled
+                        >
+                            Organize files
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
