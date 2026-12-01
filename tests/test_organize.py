@@ -100,7 +100,7 @@ def test_organize_folder_skips_symbolic_links(tmp_path):
 
     report = organize_folder(str(tmp_path))
 
-    assert target_file.exists()
+    assert (tmp_path / "Images" / "photo.jpg").exists()
     assert symlink.is_symlink()
 
     assert len(report["skipped"]) == 1
